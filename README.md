@@ -1,27 +1,35 @@
-# recipe-app-fullstack-node-mongodb-recipe-app
-Fullstack recipe application built with Node.js, Express, MongoDB Atlas, and vanilla JavaScript. Supports CRUD operations through a REST API.
-# Recipe App – Node.js & MongoDB
+MongoDB CRUD – Recipe App
+Detta är ett skolprojekt där jag har byggt en fullständig Node.js-applikation med MongoDB Atlas. Användaren kan visa, lägga till, uppdatera och ta bort exotiska maträtter via ett enkelt gränssnitt (HTML och JavaScript).
 
-This project is a fullstack recipe application built with Node.js, Express, and MongoDB Atlas.  
-The application allows users to view, add, update, and delete recipes through a REST API.
+Tekniker
+Node.js och Express
 
-## Features
-- REST API with CRUD operations
-- MongoDB Atlas database
-- Node.js and Express backend
-- HTML frontend that fetches data from the API
-- Fetch API used to display recipes dynamically
+MongoDB Atlas
 
-## API Endpoints
-GET /api/dishes – Get all dishes  
-GET /api/dishes/:name – Get a dish by name  
-POST /api/dishes – Add a new dish  
-PUT /api/dishes/:id – Update a dish  
-DELETE /api/dishes/:id – Delete a dish  
+Mongoose
 
-## Technologies
-- Node.js
-- Express.js
-- MongoDB Atlas
-- JavaScript
-- HTML
+HTML och Fetch API
+
+Git och GitHub
+
+Kom igång
+Klona projektet:
+git clone https://github.com/fetyan78/recipe-app.git
+cd recipe-app
+
+Installera beroenden:
+npm install
+
+Skapa en .env-fil och lägg in följande:
+PORT=5001
+CONNECTION_URL=mongodb+srv://<user>:<password>@<cluster-url>/?retryWrites=true&w=majority
+
+Starta servern:
+node index.js
+
+Skriv i webbläsaren:
+http://localhost:5001
+
+Reflektion:
+Jag hade problem med att rätt HTML-fil visades i början. Det löste jag genom att ta bort en gammal index.html som låg fel, och placera den nya i rätt mapp (public).
+Jag lärde mig också hur man kopplar frontend med en MongoDB-databas via Express och hur man hanterar rutter och APIanrop.
